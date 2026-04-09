@@ -82,7 +82,9 @@ This Student Management System is a database designed to help schools manage the
 
 ## Reflection (What I learned)
 
-Throughout this midterm project, I learned how to properly design tables with primary keys and foreign keys to maintain data integrity. I also understood the importance of normalization, specifically breaking down tables from UNF to 3NF to eliminate redundancy and avoid data anomalies. I gained knowledge on how to write different types of SQL operations including SELECT, INSERT, UPDATE, DELETE, JOIN, and subqueries. I also learned how indexing makes database searches faster by avoiding full table scans. Additionally, I learned how to use Git and GitHub to initialize a repository, commit changes, and push code. I also practiced using phpMyAdmin to execute SQL commands and manage databases. This project gave me hands-on experience in building a complete database system from scratch. I now understand why proper database design is important for any application that needs to store and retrieve data efficiently.
+Throughout this midterm project, I learned how to properly design tables with primary keys and foreign keys to maintain data integrity. I also understood the importance of normalization, specifically breaking down tables from UNF to 3NF to eliminate redundancy and avoid data anomalies. 
+I gained knowledge on how to write different types of SQL operations including SELECT, INSERT, UPDATE, DELETE, JOIN, and subqueries. I also learned how indexing makes database searches faster by avoiding full table scans. Additionally, I learned how to use Git and GitHub to initialize a repository, commit changes, and push code. I also practiced using phpMyAdmin to execute SQL commands and manage databases. 
+This project gave me hands-on experience in building a complete database system from scratch. I now understand why proper database design is important for any application that needs to store and retrieve data efficiently.
 ---
 
 ## How to Run This Project
